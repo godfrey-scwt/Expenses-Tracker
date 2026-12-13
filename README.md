@@ -1,4 +1,4 @@
-#Expense Tracker
+# Expense Tracker
 
 A command-line Python script where the user enters expense amounts one at a time. It adds them up and prints the final total when the user types `quit`.
 
